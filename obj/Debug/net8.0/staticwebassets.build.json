@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "/l4sQ9EeQjiizuSkP9N3EW/ImZUtXeNts+FHGYKq0PA=",
+  "Source": "tp_restApi",
+  "BasePath": "_content/tp_restApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
